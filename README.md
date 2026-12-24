@@ -122,30 +122,30 @@ Strengthening computer science fundamentals while turning core concepts into wor
   <tr>
     <td width="50%" valign="top">
       <!-- TODO: add assets/project1.png -->
-      <h3>🛠️ Project 1 — Coming Soon</h3>
-      <p><em><!-- TODO: Add 1-2 line project description --></em> Building personal projects to strengthen programming fundamentals and ship practical applications.</p>
+      <h3>🗳️ Digital Suggestion Box</h3>
+      <p>Flask civic engagement platform for submitting, reviewing, and tracking local-government suggestions with private 8-digit tracking, role-based dashboards, and bilingual (English/Kannada) AI drafting.</p>
       <p>
-        <code>Python</code> • <code>Git</code> • <code>GitHub</code>
+        <code>Python</code> • <code>Flask</code> • <code>SQLAlchemy</code> • <code>SQLite</code> • <code>HTML/CSS</code>
       </p>
       <p>
-        <a href="https://github.com/codewithdiganth">
-          <img src="https://img.shields.io/badge/💻_Repository-GitHub-0A101F?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub Profile" />
+        <a href="https://github.com/codewithdiganth/Digital-Suggestion-Box">
+          <img src="https://img.shields.io/badge/💻_Repository-GitHub-0A101F?style=flat-square&logo=github&logoColor=FFFFFF" alt="Digital Suggestion Box Repo" />
         </a>
-        <!-- TODO: Add Live Demo badge once deployed -->
+        <!-- TODO: Add Live Demo badge if deployed -->
       </p>
     </td>
     <td width="50%" valign="top">
       <!-- TODO: add assets/project2.png -->
-      <h3>🌐 Project 2 — Coming Soon</h3>
-      <p><em><!-- TODO: Add 1-2 line project description --></em> Applying Web Development and SQL fundamentals to practical, real-world builds.</p>
+      <h3>📚 Smart Library Management System</h3>
+      <p>Web-based university library management system with Admin, Staff, and Student workspaces, book circulation &amp; catalog tools, seat reservation, waitlists, and QR/AI assistant support.</p>
       <p>
-        <code>HTML</code> • <code>CSS</code> • <code>JavaScript</code> • <code>SQL</code>
+        <code>Python</code> • <code>Flask</code> • <code>SQLite</code> • <code>QR Code</code> • <code>HTML/CSS</code>
       </p>
       <p>
-        <a href="https://github.com/codewithdiganth">
-          <img src="https://img.shields.io/badge/💻_Repository-GitHub-0A101F?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub Profile" />
+        <a href="https://github.com/codewithdiganth/library-managment">
+          <img src="https://img.shields.io/badge/💻_Repository-GitHub-0A101F?style=flat-square&logo=github&logoColor=FFFFFF" alt="Smart Library Management System Repo" />
         </a>
-        <!-- TODO: Add Live Demo badge once deployed -->
+        <!-- TODO: Add Live Demo badge if deployed -->
       </p>
     </td>
   </tr>
