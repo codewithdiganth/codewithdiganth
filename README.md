@@ -155,22 +155,31 @@ Strengthening computer science fundamentals while turning core concepts into wor
 
 <br/>
 
-<!-- ===== 7. CURRENT FOCUS ===== -->
-### 🔭 Current Focus & Active Learning
+<!-- ===== 7 & 8. CURRENT FOCUS & ENGINEERING PRINCIPLES ===== -->
+### 🎯 Current Focus &amp; Engineering Principles
 
-- **Learning:** Data Structures &amp; Algorithms and Web Development.
-- **Building:** Personal projects to strengthen computer science fundamentals.
-- **Goals:** Build and publish real-world projects, and contribute to open source.
-
-<br/>
-
-<!-- ===== 8. ENGINEERING PRINCIPLES ===== -->
-### 💻 Engineering Approach & Principles
-
-- **Fundamentals First:** Prioritize strong algorithmic thinking, clear problem breakdown, and core language mastery before adding complexity.
-- **Build to Learn:** Convert theoretical concepts into practical applications by writing, testing, and debugging real code.
-- **Clean &amp; Readable Code:** Focus on structured logic, meaningful naming, and clean commit histories using Git &amp; GitHub.
-- **Consistent Practice:** Grow steadily through regular problem solving and open-source collaboration.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔭 Current Focus</h4>
+      <ul>
+        <li><strong>Learning:</strong> Data Structures &amp; Algorithms and Web Development</li>
+        <li><strong>Building:</strong> Personal projects to strengthen computer science fundamentals</li>
+        <li><strong>Goals:</strong> Build and publish real-world projects</li>
+        <li><strong>Open Source:</strong> Preparing to contribute to open-source projects</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧭 Engineering Principles</h4>
+      <ul>
+        <li><strong>Fundamentals First</strong> — prioritize strong algorithmic thinking and core language mastery before adding complexity</li>
+        <li><strong>Build to Learn</strong> — convert theory into practical applications by writing, testing, and debugging real code</li>
+        <li><strong>Clean &amp; Readable Code</strong> — focus on structured logic, meaningful naming, and clean commit histories</li>
+        <li><strong>Consistent Practice</strong> — grow steadily through regular problem solving and open-source collaboration</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -198,61 +207,14 @@ Strengthening computer science fundamentals while turning core concepts into wor
 <!-- ===== 10. TECH STACK ===== -->
 <a id="tech-stack"></a>
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
-<table>
-  <thead>
-    <tr>
-      <th width="28%" align="left">Domain</th>
-      <th width="72%" align="left">Technologies &amp; Tools</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="middle">
-        <b>💻 Languages</b><br/>
-        <sub>Core &amp; Problem Solving</sub>
-      </td>
-      <td valign="middle">
-        <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-0A101F?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=0A101F" alt="Python" /></a>
-        <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-0A101F?style=for-the-badge&logo=c&logoColor=A8B9CC&labelColor=0A101F" alt="C" /></a>
-        <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-0A101F?style=for-the-badge&logo=openjdk&logoColor=ED8B00&labelColor=0A101F" alt="Java" /></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-0A101F?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0A101F" alt="JavaScript" /></a>
-        <a href="https://en.wikipedia.org/wiki/SQL"><img src="https://img.shields.io/badge/SQL-0A101F?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0A101F" alt="SQL" /></a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <b>🌐 Frontend</b><br/>
-        <sub>Web Structure, Style &amp; Logic</sub>
-      </td>
-      <td valign="middle">
-        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-0A101F?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=0A101F" alt="HTML5" /></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-0A101F?style=for-the-badge&logo=css3&logoColor=1572B6&labelColor=0A101F" alt="CSS3" /></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-0A101F?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0A101F" alt="JavaScript" /></a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <b>🗄️ Databases</b><br/>
-        <sub>Relational Queries &amp; Storage</sub>
-      </td>
-      <td valign="middle">
-        <a href="https://en.wikipedia.org/wiki/SQL"><img src="https://img.shields.io/badge/SQL-0A101F?style=for-the-badge&logo=sqlite&logoColor=22D3EE&labelColor=0A101F" alt="SQL" /></a>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle">
-        <b>🛠️ Tools &amp; VCS</b><br/>
-        <sub>Source Control &amp; Collaboration</sub>
-      </td>
-      <td valign="middle">
-        <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-0A101F?style=for-the-badge&logo=git&logoColor=F05032&labelColor=0A101F" alt="Git" /></a>
-        <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-0A101F?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=0A101F" alt="GitHub" /></a>
-      </td>
-    </tr>
-  </tbody>
-</table>
+| Category | Technologies | Focus |
+| :--- | :--- | :--- |
+| **Languages** | [![Python](https://img.shields.io/badge/Python-0A101F?style=for-the-badge&logo=python&logoColor=22D3EE)](https://www.python.org/) [![C](https://img.shields.io/badge/C-0A101F?style=for-the-badge&logo=c&logoColor=A78BFA)](https://en.cppreference.com/w/c) [![Java](https://img.shields.io/badge/Java-0A101F?style=for-the-badge&logo=openjdk&logoColor=A78BFA)](https://www.java.com/) [![JavaScript](https://img.shields.io/badge/JavaScript-0A101F?style=for-the-badge&logo=javascript&logoColor=34D399)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) | Problem solving, DSA &amp; practical scripting |
+| **Web Frontend** | [![HTML5](https://img.shields.io/badge/HTML5-0A101F?style=for-the-badge&logo=html5&logoColor=22D3EE)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![CSS3](https://img.shields.io/badge/CSS3-0A101F?style=for-the-badge&logo=css3&logoColor=A78BFA)](https://developer.mozilla.org/en-US/docs/Web/CSS) [![JavaScript](https://img.shields.io/badge/JavaScript-0A101F?style=for-the-badge&logo=javascript&logoColor=34D399)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) | Web structure, styling &amp; interactive UI |
+| **Database** | [![SQL](https://img.shields.io/badge/SQL-0A101F?style=for-the-badge&logo=sqlite&logoColor=34D399)](https://en.wikipedia.org/wiki/SQL) | Relational queries &amp; structured data |
+| **Tools &amp; VCS** | [![Git](https://img.shields.io/badge/Git-0A101F?style=for-the-badge&logo=git&logoColor=22D3EE)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-0A101F?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/) | Version control &amp; open-source collaboration |
 
 <!-- TODO: Add Backend / Mobile / AI-ML / Cloud-DevOps rows as you adopt those technologies. -->
 
